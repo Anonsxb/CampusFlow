@@ -1,7 +1,18 @@
+
+# Maven build output
 target/
+
+# Java compiled files
 *.class
+
+# Log files
 *.log
+
+# IDE files
 .idea/
 .settings/
 .classpath
 .project
+
+# VS Code workspace settings (optional)
+.vscode/

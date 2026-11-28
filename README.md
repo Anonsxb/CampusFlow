@@ -1,44 +1,118 @@
 
 # CampusFlow
 
-A personal academic and productivity task management
-application built using Java.
+A Java-based academic and productivity task management
+application.
 
-## Problem
+## About
 
-Students often manage academic assignments, coding
-projects, examinations and personal tasks across
-different platforms.
+CampusFlow is a console-based task management application
+designed to help students manage academic assignments,
+coding tasks, deadlines and personal work.
 
-CampusFlow aims to centralize task management.
+The project is being developed incrementally to explore
+Java programming and software engineering concepts.
 
-## Current Version
+## Features
 
-v0.1 - Project initialization
-
-## Planned Features
-
-- [ ] Add tasks
-- [ ] View tasks
-- [ ] Complete tasks
-- [ ] Delete tasks
-- [ ] Search tasks
-- [ ] Filter tasks
-- [ ] Sort tasks
+- Create tasks
+- View all tasks
+- View completed tasks
+- Update task titles
+- Update task priorities
+- Mark tasks as completed
+- Delete tasks
+- Validate user input
+- Generate unique task IDs
 
 ## Technology Stack
 
 - Java
 - Maven
+- JUnit 4
 - Git
+- GitHub
 
-## Project Status
+## Project Structure
 
-Currently under development.
+```text
+com.campusflow/
+├── model/
+│   ├── Task.java
+│   ├── Priority.java
+│   └── TaskStatus.java
+│
+├── service/
+│   └── TaskService.java
+│
+├── ui/
+│   └── ConsoleApp.java
+│
+└── App.java
+```
+
+## Getting Started
+
+### Requirements
+
+- Java JDK
+- Maven
+
+### Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### Navigate to the project
+
+```bash
+cd CampusFlow
+```
+
+### Run tests
+
+```bash
+mvn clean test
+```
+
+### Build the project
+
+```bash
+mvn package
+```
+
+### Run the application
+
+```bash
+java -cp target/classes com.campusflow.App
+```
+
+## Current Limitations
+
+- Tasks are stored in memory.
+- Data is lost when the application exits.
+- The application currently uses a console interface.
+- There is no multi-user functionality.
 
 ## Future Improvements
 
-- File persistence
+- File-based persistence
 - Database integration
-- REST API
-- Web interface
+- PostgreSQL
+- Spring Boot REST API
+- Automated integration tests
+- Web-based interface
+
+## Learning Objectives
+
+This project explores:
+
+- Object-oriented programming
+- Encapsulation
+- Collections and Generics
+- CRUD operations
+- Exception handling
+- Software architecture
+- Automated testing
+- Version control

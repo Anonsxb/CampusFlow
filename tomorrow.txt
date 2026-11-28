@@ -1,0 +1,13 @@
+
+TaskService test plan
+
+Test	What to check
+
+shouldFindTaskById	Creating a task and retrieving it returns that task
+shouldThrowWhenTaskNotFound	Searching for ID 999 throws NoSuchElementException
+shouldCompleteTask	Completing a task changes its status
+shouldUpdateTaskTitle	The new title is stored
+shouldUpdateTaskPriority	The new priority is stored
+shouldReturnOnlyCompletedTasks	Pending tasks aren't included
+shouldDeleteTask	Existing task is deleted and method returns true
+shouldReturnFalseWhenDeletingMissingTask

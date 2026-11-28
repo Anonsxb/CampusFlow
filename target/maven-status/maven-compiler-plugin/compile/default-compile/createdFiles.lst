@@ -1,1 +1,6 @@
+com\campusflow\model\TaskStatus.class
+com\campusflow\service\TaskService.class
+com\campusflow\ui\ConsoleApp.class
 com\campusflow\App.class
+com\campusflow\model\Task.class
+com\campusflow\model\Priority.class

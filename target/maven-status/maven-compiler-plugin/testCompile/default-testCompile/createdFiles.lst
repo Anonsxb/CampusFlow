@@ -1,1 +1,3 @@
+com\campusflow\model\TaskTest.class
 com\campusflow\AppTest.class
+com\campusflow\service\TaskServiceTest.class
